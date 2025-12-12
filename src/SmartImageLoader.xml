@@ -45,8 +45,8 @@
 
             <propertyGroup caption="Actions">
                 <property key="onClick" type="action" required="false">
-                <caption>On Click</caption>
-                <description>Action to execute when image is clicked</description>
+                    <caption>On Click</caption>
+                    <description>Action to execute when image is clicked</description>
                 </property>
             </propertyGroup>
         </propertyGroup>
