@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<widget id="lowcodelabs.smartimageloader.SmartImageLoader" pluginWidget="true" needsEntityContext="true" offlineCapable="true"
+        supportedPlatform="Web"
+        xmlns="http://www.mendix.com/widget/1.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd">
+    <name>Smart Image Loader</name>
+    <description>A powerful image widget that loads images reliably with automatic retries, fallback support, and a smooth loading experience</description>
+    <icon/>
+    <properties>
+        <propertyGroup caption="General">
+            <propertyGroup caption="Data Source">
+                <property key="imageUrl" type="attribute" required="true">
+                    <caption>Image URL</caption>
+                    <description>Attribute containing the Image URL from the entity</description>
+                    <attributeTypes>
+                        <attributeType name="String" />
+                    </attributeTypes>
+                </property>
+
+                <property key="fallbackUrl" type="attribute" required="false">
+                    <caption>Fallback URL</caption>
+                    <description>Fallback Image URL if the Main Image fails to Load</description>
+                    <attributeTypes>
+                        <attributeType name="String"/>
+                    </attributeTypes> 
+                </property>
+            </propertyGroup>
+
+            <propertyGroup caption="Accesibility">
+                <property key="altText" type="attribute" required="false">
+                    <caption>Alt Text</caption>
+                    <description>Alternative Text For Accesibility</description>
+                    <attributeTypes>
+                        <attributeType name="String"/>
+                    </attributeTypes>
+                </property>
+            </propertyGroup>
+
+            <propertyGroup caption="Retry Settings">
+                <property key="maxRetries" type="integer" defaultValue="3">
+                    <caption>Max Retries</caption>
+                    <description>Number of retry attempts if image fails to load</description>
+                </property>
+            </propertyGroup>
+
+            <propertyGroup caption="Actions">
+                <property key="onClick" type="action" required="false">
+                <caption>On Click</caption>
+                <description>Action to execute when image is clicked</description>
+                </property>
+            </propertyGroup>
+        </propertyGroup>
+    </properties>
+</widget>
